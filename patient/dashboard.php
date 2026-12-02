@@ -421,7 +421,7 @@ include '../includes/header.php';
                         <span class="message-sender"><?php echo htmlspecialchars($message['sender_name']); ?></span>
                         <span class="message-time"><?php echo time_ago($message['created_at']); ?></span>
                     </div>
-                    <div class="message-text"><?php echo htmlspecialchars($message['message']); ?></div>
+                    <div class="message-text"><?php echo !empty($message['is_voice']) ? '🎤 Voice message' : htmlspecialchars($message['message']); ?></div>
                 </div>
             </a>
         <?php endwhile; ?>

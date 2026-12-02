@@ -4,6 +4,28 @@ An online therapy platform that connects patients with licensed therapists. Pati
 
 Built with plain **PHP, MySQL, HTML, CSS and JavaScript**, with no framework, as the final project for *Web Technologies (CSC336)* at COMSATS University Islamabad.
 
+![TherapyConnect home page](screenshots/home.png)
+
+---
+
+## Screenshots
+
+| Find a therapist | Book a session |
+|---|---|
+| ![Find a therapist](screenshots/find-therapists.png) | ![Book a session](screenshots/book-session.png) |
+
+| Messages (text and voice) | Admin dashboard |
+|---|---|
+| ![Messages](screenshots/messages.png) | ![Admin dashboard](screenshots/admin-dashboard.png) |
+
+| Therapist: appointments | Therapist: patients |
+|---|---|
+| ![Therapist appointments](screenshots/therapist-appointments.png) | ![Therapist patients](screenshots/therapist-patients.png) |
+
+| Login (with demo accounts) | Register as patient or therapist |
+|---|---|
+| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
+
 ---
 
 ## Features

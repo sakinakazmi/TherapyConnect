@@ -317,7 +317,7 @@ include '../includes/header.php';
 </style>
 
 <div class="container">
-    <h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem;">Welcome back, Dr. <?php echo htmlspecialchars($_SESSION['name']); ?>!</h1>
+    <h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem;">Welcome back, <?php echo htmlspecialchars($_SESSION['name']); ?>!</h1>
     <p style="color: #666; margin-bottom: 2rem;">Here's your practice overview for today</p>
 
     <!-- Statistics -->
